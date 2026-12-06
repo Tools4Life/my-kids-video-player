@@ -1,10 +1,45 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Kids Video Player — Support</title>
-<style>body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#1d2433}
-h1{font-size:28px} a{color:#2f6fdb} nav a{margin-right:16px} @media(prefers-color-scheme:dark){body{background:#14161c;color:#e8eaf0} a{color:#7aa7ff}}</style>
-</head><body><nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
-<h1>My Kids Video Player — Support</h1>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --ink:#1d2433; --soft:#5b6478; --card:#ffffff; --coral:#f0645a; --sky1:#8fd0fb; --sky2:#e7f5ff; --line:#e6ebf2; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#eef1f7; --soft:#a9b1c2; --card:#1e2330; --sky1:#1b2a5c; --sky2:#141826; --line:#2c3344; --coral:#ff7a70; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 -apple-system, "SF Pro Rounded", system-ui, sans-serif; color:var(--ink);
+         background:linear-gradient(180deg, var(--sky1) 0, var(--sky2) 360px) no-repeat, var(--sky2); min-height:100vh; }
+  header { text-align:center; padding:48px 20px 24px; }
+  header img { width:112px; height:112px; border-radius:26px; box-shadow:0 10px 30px rgba(20,40,80,.25); }
+  header h1 { font-size:28px; margin:18px 0 4px; letter-spacing:-.01em; }
+  header p { margin:0; color:var(--soft); }
+  nav { display:flex; justify-content:center; gap:10px; margin-top:20px; }
+  nav a { text-decoration:none; color:var(--ink); background:var(--card); padding:8px 18px; border-radius:999px;
+          font-weight:600; font-size:15px; box-shadow:0 2px 8px rgba(20,40,80,.10); }
+  nav a.on { background:var(--coral); color:#fff; }
+  main { max-width:680px; margin:0 auto 48px; padding:0 20px; }
+  .card { background:var(--card); border-radius:22px; padding:8px 28px 20px; box-shadow:0 6px 24px rgba(20,40,80,.10); }
+  .card p:has(> strong:first-child) { margin-top:22px; }
+  strong { color:var(--ink); }
+  ul { padding-left:20px; } li { margin:6px 0; } li::marker { color:var(--coral); }
+  a { color:var(--coral); }
+  footer { text-align:center; color:var(--soft); font-size:14px; padding:0 20px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="My Kids Video Player app icon">
+  <h1>My Kids Video Player</h1>
+  <p>A calm, offline video player for your own videos.</p>
+  <nav><a href="index.html" class="on">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+</header>
+<main><div class="card">
+<h2>Support</h2>
 <p><strong>Adding videos</strong></p>
 <ul>
 <li>On iPhone or iPad: open the grown-up area (hold the lock button at the top right for 2 seconds and enter your code), then All Videos → Add Videos from Files, and pick files from Files or iCloud Drive.</li>
@@ -15,4 +50,7 @@ h1{font-size:28px} a{color:#2f6fdb} nav a{margin-right:16px} @media(prefers-colo
 <p><strong>Watch Time</strong> sets how long a viewing session lasts. A ring shows the time left; in the last minute the sound fades gently and the video stops at the end. A grown-up can start a new session.</p>
 <p><strong>Which videos play?</strong> The app plays video files you add (such as MP4 or MOV). It doesn&#x27;t stream or download videos.</p>
 <p><strong>Contact:</strong> <a href="mailto:dailyfaith.dev@gmail.com">dailyfaith.dev@gmail.com</a> — please include your device model and iOS version.</p>
-</body></html>
+</div></main>
+<footer>© 2026 Daily Faith Studio</footer>
+</body>
+</html>
