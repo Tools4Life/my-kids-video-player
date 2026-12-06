@@ -81,7 +81,7 @@ PAGE = """<!DOCTYPE html>
 
 for md, out, which in [("support.md", "index.html", "support"), ("privacy-policy.md", "privacy.html", "privacy")]:
     title, content = body((src / md).read_text())
-    title = title.replace("My Kids Video Player — ", "").replace(" — My Kids Video Player", "")
+    title = title.strip()
     (root / out).write_text(PAGE.format(
         title=title, content=content,
         support_on=' class="on"' if which == "support" else "",
